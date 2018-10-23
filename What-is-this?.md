@@ -1,7 +1,7 @@
-# johnNotes
-johnNotes is easy microblogging for everyone.
+# Quack
+Quack is easy microblogging for everyone.
 
-## Notestream
+## Quackstream
 Basically a blog. Your own compilation of notes. Users may have up to 3 notestreams.
-## Notes
+## Quack
 A post on your notestream
